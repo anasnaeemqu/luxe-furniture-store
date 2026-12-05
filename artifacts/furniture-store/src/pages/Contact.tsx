@@ -57,7 +57,7 @@ export default function Contact() {
 
       <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 xl:gap-24">
-          
+
           {/* Form */}
           <div>
             <h2 className="text-2xl font-display mb-8">Send a Message</h2>
@@ -65,7 +65,7 @@ export default function Contact() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-medium mb-2">Name</label>
-                  <input 
+                  <input
                     {...register("name")}
                     className="w-full px-4 py-3 bg-secondary/20 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                     placeholder="Jane Doe"
@@ -74,7 +74,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <label className="block text-sm font-medium mb-2">Email</label>
-                  <input 
+                  <input
                     {...register("email")}
                     className="w-full px-4 py-3 bg-secondary/20 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                     placeholder="jane@example.com"
@@ -82,10 +82,10 @@ export default function Contact() {
                   {errors.email && <p className="text-destructive text-xs mt-1">{errors.email.message}</p>}
                 </div>
               </div>
-              
+
               <div>
                 <label className="block text-sm font-medium mb-2">Subject</label>
-                <input 
+                <input
                   {...register("subject")}
                   className="w-full px-4 py-3 bg-secondary/20 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all"
                   placeholder="Order Inquiry"
@@ -95,7 +95,7 @@ export default function Contact() {
 
               <div>
                 <label className="block text-sm font-medium mb-2">Message</label>
-                <textarea 
+                <textarea
                   {...register("message")}
                   rows={6}
                   className="w-full px-4 py-3 bg-secondary/20 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all resize-none"
@@ -120,19 +120,19 @@ export default function Contact() {
                   <div>
                     <h4 className="font-medium text-foreground">Flagship Gallery</h4>
                     <p className="text-muted-foreground mt-1 text-sm leading-relaxed">
-                      123 Design District Blvd<br />
+                      Liaquatabad No 4, Karachi district<br />
                       Suite 400<br />
-                      New York, NY 10001
+                      Karachi, Sindh 10001
                     </p>
                   </div>
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-5 h-5 text-primary mr-4 shrink-0" />
-                  <p className="text-muted-foreground text-sm">+1 (800) 555-LUXE</p>
+                  <p className="text-muted-foreground text-sm">+92 3182341529</p>
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-5 h-5 text-primary mr-4 shrink-0" />
-                  <p className="text-muted-foreground text-sm">concierge@luxefurniture.com</p>
+                  <p className="text-muted-foreground text-sm">anasnaeem914@gmail.com</p>
                 </div>
                 <div className="flex items-start">
                   <Clock className="w-5 h-5 text-primary mt-1 mr-4 shrink-0" />
@@ -150,7 +150,7 @@ export default function Contact() {
 
             {/* Simulated Map image */}
             <div className="aspect-[16/9] w-full bg-secondary rounded-xl overflow-hidden grayscale contrast-125 opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-700">
-               <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Location Map" className="w-full h-full object-cover" />
+              <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Location Map" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>

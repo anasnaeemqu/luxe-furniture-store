@@ -121,7 +121,7 @@ export default function Contact() {
                     <h4 className="font-medium text-foreground">Flagship Gallery</h4>
                     <p className="text-muted-foreground mt-1 text-sm leading-relaxed">
                       Liaquatabad No 4, Karachi district<br />
-                      Suite 400<br />
+                      Shop No 400<br />
                       Karachi, Sindh 10001
                     </p>
                   </div>

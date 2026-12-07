@@ -25,9 +25,9 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=2000&q=80" 
-            alt="Minimalist Living Room" 
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=2000&q=80"
+            alt="Minimalist Living Room"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-foreground/30 mix-blend-multiply" />
@@ -43,7 +43,7 @@ export default function Home() {
               Design That Breathes.
             </motion.h1>
             <motion.p variants={FADE_UP} className="text-background/80 text-lg md:text-xl max-w-2xl mx-auto font-light">
-              Elevate your sanctuary with pieces crafted from natural materials, 
+              Elevate your sanctuary with pieces crafted from natural materials,
               focusing on organic warmth and understated elegance.
             </motion.p>
             <motion.div variants={FADE_UP} className="pt-8">
@@ -68,7 +68,7 @@ export default function Home() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {[
-            { name: "Living Room", img: "https://images.unsplash.com/photo-1583847268964-b28ce8f300f3?w=800&q=80" },
+            { name: "Living Room", img: "/images/categories/living-room.jpg" },
             { name: "Bedroom", img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80" },
             { name: "Dining", img: "https://images.unsplash.com/photo-1617806118233-18e1c12e4023?w=800&q=80" }
           ].map((cat) => (
@@ -93,7 +93,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-display mb-4">Signature Pieces</h2>
             <p className="text-muted-foreground">Our most loved designs, embodying the perfect balance of form and function.</p>
           </div>
-          
+
           {isLoading ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
               {[...Array(4)].map((_, i) => (
@@ -111,7 +111,7 @@ export default function Home() {
               ))}
             </div>
           )}
-          
+
           <div className="mt-16 text-center">
             <Link href="/shop">
               <Button variant="outline" size="lg">View All Furniture</Button>
@@ -123,9 +123,9 @@ export default function Home() {
       {/* BRAND STORY / TEXTURE SECTION */}
       <section className="relative py-32 overflow-hidden flex items-center">
         <div className="absolute inset-0 z-0">
-          <img 
-            src={`${import.meta.env.BASE_URL}images/abstract-texture.png`} 
-            alt="Texture background" 
+          <img
+            src={`${import.meta.env.BASE_URL}images/abstract-texture.png`}
+            alt="Texture background"
             className="w-full h-full object-cover opacity-40"
           />
         </div>
@@ -133,7 +133,7 @@ export default function Home() {
           <div className="max-w-2xl">
             <h2 className="text-4xl md:text-5xl font-display mb-6 leading-tight">Crafted for life. Designed for beauty.</h2>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-              We believe that your home should be a reflection of your true self. 
+              We believe that your home should be a reflection of your true self.
               Our pieces are sustainably sourced and meticulously crafted to age gracefully,
               becoming a lasting part of your story.
             </p>

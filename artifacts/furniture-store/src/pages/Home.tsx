@@ -70,7 +70,7 @@ export default function Home() {
           {[
             { name: "Living Room", img: "/images/categories/living-room.jpg" },
             { name: "Bedroom", img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80" },
-            { name: "Dining", img: "https://images.unsplash.com/photo-1617806118233-18e1c12e4023?w=800&q=80" }
+            { name: "Dining", img: "/images/categories/dining.jpg" }
           ].map((cat) => (
             <Link key={cat.name} href={`/shop?category=${cat.name}`} className="group relative aspect-[3/4] overflow-hidden rounded-2xl block">
               <img src={cat.img} alt={cat.name} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
